@@ -1,0 +1,1 @@
+add a second page to demonstrate the use of sidebars
